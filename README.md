@@ -1,11 +1,10 @@
-````markdown
 # Python Word Counter 📝
 
 A simple command-line word counter application built using Python.
 
 ## About the Project
 
-Python Word Counter is a beginner-friendly application where users enter a sentence or paragraph and get the total number of words.
+Python Word Counter is a beginner-friendly application where users enter a sentence or paragraph and receive the total number of words.
 
 This project demonstrates Python programming concepts such as:
 
@@ -17,10 +16,10 @@ This project demonstrates Python programming concepts such as:
 
 ## Features
 
-- Count the number of words in a given text
-- Accept user input through the command line
-- Handle empty input validation
-- Simple and interactive interface
+- Count the number of words in user input
+- Instant word count calculation
+- Empty input validation
+- Interactive command-line interface
 
 ## Technologies Used
 
@@ -33,12 +32,12 @@ py-word-counter/
 │
 ├── src/
 │   └── word_count.py
-├── screenshots/
-│   ├── output_success.png
-│   └── output_error.png
-├── README.md
 ├── requirements.txt
-└── LICENSE
+├── README.md
+├── LICENSE
+└── screenshots/
+    ├── output_success.png
+    └── output_error.png
 ```
 
 ## How to Run
@@ -47,12 +46,6 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Indhureddie/py-word-counter.git
-```
-
-Navigate to the project folder:
-
-```bash
-cd py-word-counter
 ```
 
 Run the program:
@@ -77,8 +70,4 @@ python src/word_count.py
 - Add character and sentence count
 - Support text file input
 - Create a graphical user interface (GUI)
-
-## License
-
-This project is licensed under the MIT License.
 ````
