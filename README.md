@@ -17,8 +17,8 @@ This project demonstrates Python programming concepts such as:
 ## Features
 
 - Count the number of words in a given text
-- Accept user input through command line
-- Handles empty input validation
+- Accept user input through the command line
+- Handle empty input validation
 - Simple and interactive interface
 
 ## Technologies Used
@@ -26,35 +26,56 @@ This project demonstrates Python programming concepts such as:
 - Python 3
 
 ## Project Structure
-```
+
+```text
 py-word-counter/
 │
-├── word_count.py
+├── src/
+│   └── word_count.py
+├── screenshots/
+│   ├── output_success.png
+│   └── output_error.png
 ├── README.md
-├── LICENSE
-└── screenshots/
-    ├── output_success.png
-    └── output_error.png
-
+└── LICENSE
 ```
 
 ## How to Run
 
 Clone the repository:
 
+```bash
 git clone https://github.com/Indhureddie/py-word-counter.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd py-word-counter
+```
 
 Run the program:
 
-python word_count.py
+```bash
+python src/word_count.py
+```
 
 ## Output Screenshot
 
-[Word Counter Output](https://github.com/Indhureddie/py-word-counter/blob/main/screenshots/output_success.png)
+### Successful Execution
+
+![Successful Output](screenshots/output_success.png)
+
+### Empty Input Handling
+
+![Error Output](screenshots/output_error.png)
 
 ## Future Improvements
 
 - Add word frequency analysis
 - Add character and sentence count
 - Support text file input
-- Create a graphical interface
+- Create a graphical user interface (GUI)
+
+## License
+
+This project is licensed under the MIT License.
