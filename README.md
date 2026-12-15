@@ -1,3 +1,4 @@
+````markdown
 # Python Word Counter 📝
 
 A simple command-line word counter application built using Python.
@@ -36,6 +37,7 @@ py-word-counter/
 │   ├── output_success.png
 │   └── output_error.png
 ├── README.md
+├── requirements.txt
 └── LICENSE
 ```
 
@@ -79,3 +81,4 @@ python src/word_count.py
 ## License
 
 This project is licensed under the MIT License.
+````
